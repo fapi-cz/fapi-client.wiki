@@ -2,7 +2,7 @@ Předpokladem je správně vytvořený a připojený FAPI klient. [Návod na nas
 
 [API dokumentace](https://web.fapi.cz/api-doc/#api-Clients) enpointu clients.
 
-### 1. Vytvoření klienta
+### Vytvoření klienta
 Vytvoříme se klienta například Josefa Nováka.
 ```php
 $client = $fapiClient->getClients()->create([
@@ -66,6 +66,7 @@ foreach ($clients as $client) {
 	//... vlastní operace
 }
 ```
+
 ### Smazání klienta
 Klienta lze smazat pouze v případě, že k němu nejsou přiřazené žádné faktury. 
 ```php
