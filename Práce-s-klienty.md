@@ -1,5 +1,7 @@
 Předpokladem je správně vytvořený a připojený FAPI klient. [Návod na nastavení a vytvoření FAPI klienta.](https://github.com/fapi-cz/fapi-client/wiki/Vytvo%C5%99en%C3%AD-klienta-a-kontrola-p%C5%99ipojen%C3%AD)
 
+[API dokumentace](https://web.fapi.cz/api-doc/#api-Clients) enpointu clients.
+
 ### 1. Vytvoření klienta
 Vytvoříme se klienta například Josefa Nováka.
 ```php
